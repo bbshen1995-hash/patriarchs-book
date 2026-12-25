@@ -131,11 +131,12 @@ html,body{margin:0;height:100%;overflow:hidden;background:var(--wood);color:var(
 #nav button{border:1px solid rgba(217,199,164,.35);background:rgba(20,12,6,.55);color:#e8d9bb;font:inherit;font-size:18px;
   width:40px;height:40px;border-radius:50%;cursor:pointer}
 #pname,#nav button.txt{white-space:nowrap}
-@media (max-width:480px){#nav{gap:8px;font-size:13px;letter-spacing:.08em}#nav button{width:36px;height:36px}#skip{bottom:64px}}
+@media (max-width:480px){#nav{gap:8px;font-size:13px;letter-spacing:.08em}#nav button{width:36px;height:36px}}
 #nav button.txt{width:auto;border-radius:20px;padding:0 14px;font-size:14px;letter-spacing:.2em}
 #nav button:disabled{opacity:.3;cursor:default}
 #skip{position:fixed;right:16px;bottom:16px;z-index:6;display:none;border:1px solid rgba(217,199,164,.35);background:rgba(20,12,6,.6);color:#e8d9bb;font:inherit;font-size:13px;letter-spacing:.1em;padding:7px 12px;border-radius:18px;cursor:pointer}
 #skip kbd{font:inherit;font-size:11px;opacity:.7;border:1px solid rgba(217,199,164,.35);border-radius:4px;padding:0 4px}
+@media (max-width:759px){#skip{bottom:66px}}  /* 要放在 #skip 基本規則之後，才不會壓住「說明」 */
 @media (max-width:759px){#note .paper{max-height:46vh;padding:24px 24px 24px}}
 @media (prefers-reduced-motion:reduce){#world,#leaf{transition:none}.writing .ch{animation-duration:.01s;animation-delay:0s}}
 </style>
